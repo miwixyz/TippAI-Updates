@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>TippAI</title>
         <item>
-            <title>1.13.0</title>
-            <pubDate>Thu, 26 Nov 2026 16:12:54 +0100</pubDate>
+            <title>1.14.0</title>
+            <pubDate>Sat, 28 Nov 2026 17:40:38 +0100</pubDate>
             <link>https://github.com/miwixyz/TippAI-Updates</link>
-            <sparkle:version>34</sparkle:version>
-            <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<meta charset="utf-8"><h3>Funktionen</h3><p>• <b>Volltextsuche:</b> Die Suche findet jetzt jede Notiz, in der alle eingegebenen Wörter vorkommen, egal in welcher Reihenfolge. „Rechnung Kino“ findet also auch „Kino … Rechnung“. Groß- und Kleinschreibung und Akzente spielen keine Rolle: „cafe“ findet „Café“.</p><p>• <b>Suche über alle Ordner:</b> Sobald du suchst, durchsucht TippAI alle Notizen, nicht nur den gewählten Ordner. Die Liste heißt dann „Suche in allen Notizen“. Der Papierkorb bleibt außen vor.</p><p>• <b>Treffer hervorgehoben:</b> In der Liste stehen die gefundenen Wörter fett, und die Vorschau springt zur Fundstelle.</p>]]></description>
-            <enclosure url="https://github.com/miwixyz/TippAI-Updates/releases/download/v1.13.0/TippAI-v1.13.0-macOS.zip" length="5185138" type="application/octet-stream" sparkle:edSignature="UGqRc54aOCgGhnbjq1gNE2RAoX4kr8IdOn97bMVYhMI/2RVALILj8EWXEqoPbgbB38Uu6waPN0nuN3E9kj8lCw=="></enclosure>
+            <description><![CDATA[<meta charset="utf-8"><h3>Funktionen</h3><p>• <b>Neues App-Symbol:</b> TippAI zeigt jetzt das Maskottchen der App-Familie, auf dem Mac und auf dem iPhone.</p><p>• <b>Eigenes Menüleistensymbol (Mac):</b> Statt des allgemeinen Notizsymbols steht in der Menüleiste ein eigenes TippAI-Symbol, gut zu unterscheiden von den anderen Apps der Familie. Es passt sich wie die Systemsymbole hell und dunkel an.</p><p>• <b>Ton bei fertiger KI-Aktion (Mac):</b> Auf Wunsch spielt TippAI einen kurzen Ton, sobald eine KI-Aktion ihr Ergebnis liefert. Einschalten unter Einstellungen → Lokale KI → „Ton bei fertiger KI-Aktion“. Ab Werk ist der Ton aus.</p>]]></description>
+            <enclosure url="https://github.com/miwixyz/TippAI-Updates/releases/download/v1.14.0/TippAI-v1.14.0-macOS.zip" length="5400579" type="application/octet-stream" sparkle:edSignature="icEdMUKdldEMM6/fSLME0I3Zk+Aby/7yu869o1s6vI9v2sQGSuqRS+d5EumvA/G94broJ11xA+Fy7u/1VvotDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wkRusL8vfWUI2l+rtcSE+IgYmQYWfsoGOdGuB0UYlDEq07SaaML0AqWb/NAm/lx23ysXtHJP/bgvL1h90LByCw==
-length: 1848
+edSignature: 6Y0lyJl8udcDiwDTk+yLj2bO1mxauHMRtBSX6EtkGoiNEKfllzY60ovgtKHa8g08NCjErhcpBoVKIKYmbwVwCw==
+length: 1829
 -->
