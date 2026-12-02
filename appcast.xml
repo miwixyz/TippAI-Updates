@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>TippAI</title>
         <item>
-            <title>1.14.0</title>
-            <pubDate>Sat, 28 Nov 2026 17:40:38 +0100</pubDate>
+            <title>1.14.1</title>
+            <pubDate>Wed, 02 Dec 2026 11:08:57 +0100</pubDate>
             <link>https://github.com/miwixyz/TippAI-Updates</link>
-            <sparkle:version>35</sparkle:version>
-            <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>1.14.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<meta charset="utf-8"><h3>Funktionen</h3><p>• <b>Neues App-Symbol:</b> TippAI zeigt jetzt das Maskottchen der App-Familie, auf dem Mac und auf dem iPhone.</p><p>• <b>Eigenes Menüleistensymbol (Mac):</b> Statt des allgemeinen Notizsymbols steht in der Menüleiste ein eigenes TippAI-Symbol, gut zu unterscheiden von den anderen Apps der Familie. Es passt sich wie die Systemsymbole hell und dunkel an.</p><p>• <b>Ton bei fertiger KI-Aktion (Mac):</b> Auf Wunsch spielt TippAI einen kurzen Ton, sobald eine KI-Aktion ihr Ergebnis liefert. Einschalten unter Einstellungen → Lokale KI → „Ton bei fertiger KI-Aktion“. Ab Werk ist der Ton aus.</p>]]></description>
-            <enclosure url="https://github.com/miwixyz/TippAI-Updates/releases/download/v1.14.0/TippAI-v1.14.0-macOS.zip" length="5400579" type="application/octet-stream" sparkle:edSignature="icEdMUKdldEMM6/fSLME0I3Zk+Aby/7yu869o1s6vI9v2sQGSuqRS+d5EumvA/G94broJ11xA+Fy7u/1VvotDQ=="></enclosure>
+            <description><![CDATA[<meta charset="utf-8"><h3>Fehlerbehebungen</h3><p>• <b>Updates auf dem Mac:</b> Der Baustein für Updates (Sparkle) ist auf Version 2.10.1 aktualisiert. In seltenen Fällen konnte ein Update zu früh installiert werden, wenn der Ordner mit dem Update Umlaute im Namen hatte. Der Fehler lag in Sparkle und ist dort behoben. Das iPhone ist nicht betroffen.</p>]]></description>
+            <enclosure url="https://github.com/miwixyz/TippAI-Updates/releases/download/v1.14.1/TippAI-v1.14.1-macOS.zip" length="5402763" type="application/octet-stream" sparkle:edSignature="eP3GRwZioF9fG1Z6AjVH+yZcKchsg4g3ungGn/VkPHlIg3KjXZKg9sZZehhawBuiFeA27302DEEv2mTYmRZeCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6Y0lyJl8udcDiwDTk+yLj2bO1mxauHMRtBSX6EtkGoiNEKfllzY60ovgtKHa8g08NCjErhcpBoVKIKYmbwVwCw==
-length: 1829
+edSignature: eQFihsUZI5o0KibsgtscMWor9gC9N62nqv05JS4MwQCS+aT86ecKBO2ginR3OWqn/P2aJPJZa0zKZrq+osi0BQ==
+length: 1533
 -->
