@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>TippAI</title>
         <item>
-            <title>1.14.1</title>
-            <pubDate>Wed, 02 Dec 2026 11:08:57 +0100</pubDate>
+            <title>1.15.0</title>
+            <pubDate>Thu, 03 Dec 2026 17:15:18 +0100</pubDate>
             <link>https://github.com/miwixyz/TippAI-Updates</link>
-            <sparkle:version>36</sparkle:version>
-            <sparkle:shortVersionString>1.14.1</sparkle:shortVersionString>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>1.15.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<meta charset="utf-8"><h3>Fehlerbehebungen</h3><p>• <b>Updates auf dem Mac:</b> Der Baustein für Updates (Sparkle) ist auf Version 2.10.1 aktualisiert. In seltenen Fällen konnte ein Update zu früh installiert werden, wenn der Ordner mit dem Update Umlaute im Namen hatte. Der Fehler lag in Sparkle und ist dort behoben. Das iPhone ist nicht betroffen.</p>]]></description>
-            <enclosure url="https://github.com/miwixyz/TippAI-Updates/releases/download/v1.14.1/TippAI-v1.14.1-macOS.zip" length="5402763" type="application/octet-stream" sparkle:edSignature="eP3GRwZioF9fG1Z6AjVH+yZcKchsg4g3ungGn/VkPHlIg3KjXZKg9sZZehhawBuiFeA27302DEEv2mTYmRZeCQ=="></enclosure>
+            <description><![CDATA[<meta charset="utf-8"><h3>Funktionen</h3><p>• <b>KI-Aktion „Besprechung ausarbeiten“:</b> Unter den KI-Aktionen für die ganze Notiz oder eine Auswahl. Aus Stichpunkten einer Besprechung wird eine geordnete Notiz: je Thema eine Überschrift, „Entscheidungen“ (nur wenn welche im Text stehen) und „Nächste Schritte“ als Abhakliste im Format „Wer: Was (bis wann)“. Fehlt eine Person oder ein Termin, steht dort „offen“; Punkte, Namen oder Termine werden nicht dazuerfunden. Läuft wie alle KI-Aktionen lokal (Apple Intelligence oder MLX). Vorbild: Granola, aber ohne Mitschnitt.</p><p>• <b>Eigene Adresse auf dem iPhone:</b> TippAI lässt sich jetzt über die Adresse `tippai://` öffnen, zum Beispiel aus einem Starter-Widget oder einem Kurzbefehl. Die Adresse öffnet nur die App und löst nichts weiter aus.</p>]]></description>
+            <enclosure url="https://github.com/miwixyz/TippAI-Updates/releases/download/v1.15.0/TippAI-v1.15.0-macOS.zip" length="5403588" type="application/octet-stream" sparkle:edSignature="vBW2jKSCefsxI3NzfxynuTfvp3Mur4cWCQJLVsv98nGR2BTl20ncVtpvKpkxBPACvgqKV9FkMxU1kPUOAD1PDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: eQFihsUZI5o0KibsgtscMWor9gC9N62nqv05JS4MwQCS+aT86ecKBO2ginR3OWqn/P2aJPJZa0zKZrq+osi0BQ==
-length: 1533
+edSignature: rRyNAJ/CEHcacO7h8syLZ3L9lOF+kIwPxzqGxbW3dDKsFSMQzdANdcRKLphzNgzJmdYOcHH54PuCE8VEP4lXBA==
+length: 2010
 -->
